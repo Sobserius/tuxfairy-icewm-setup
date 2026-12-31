@@ -77,6 +77,19 @@ copy_replace_dir "$SCRIPT_DIR/theme/$THEME_NAME" "$THEME_DIR"
 copy_replace_dir "$SCRIPT_DIR/icons/$ICON_NAME" "$ICON_THEME_DIR"
 copy_replace_dir "$SCRIPT_DIR/cursors/$CURSOR_NAME" "$CURSOR_DIR"
 
+# IceWM only indexes XDG category folders (scalable/apps, scalable/places, ...),
+# not a flat scalable/ directory. Ensure the compatibility symlinks exist.
+if [[ -d "$ICON_THEME_DIR/scalable" && ! -d "$ICON_THEME_DIR/scalable/apps" ]]; then
+  mkdir -p "$ICON_THEME_DIR/scalable/apps"
+  (
+    cd "$ICON_THEME_DIR/scalable"
+    for f in *.svg; do
+      ln -s "../$f" "apps/$f"
+    done
+  )
+  info "Added IceWM category symlinks for Retrosmart icons"
+fi
+
 backup_path "$WALLPAPER"
 cp -a "$SCRIPT_DIR/wallpapers/$WALLPAPER_NAME" "$WALLPAPER"
 info "Installed wallpaper: $WALLPAPER"

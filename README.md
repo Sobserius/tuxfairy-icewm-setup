@@ -84,6 +84,16 @@ Xcursor themes must be laid out as `<theme>/cursors/<cursor-name>` with an
 `XcursorLibraryLoadCursor()` silently fall back to the default black X cursor.
 This repo (and the installer) keeps the proper layout.
 
+## Retrosmart / IceWM note
+
+IceWM's icon scanner only indexes XDG category folders such as
+`scalable/apps/`, `scalable/places/`, etc. — it does not index a flat
+`scalable/` folder, even though GTK does. Retrosmart ships all SVGs flat in
+`scalable/`, which made IceWM drop toolbar/menu icons when restricted with
+`IconThemes="retrosmart-icon-theme"`. The repo includes a
+`scalable/apps/` folder of relative symlinks (`../<name>.svg`) so IceWM finds
+every Retrosmart icon; the installer also creates it if it is missing.
+
 ## Regenerating the theme
 
 ```bash
