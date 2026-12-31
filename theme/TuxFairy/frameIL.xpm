@@ -1,0 +1,9 @@
+/* XPM */
+static char * frameIL_xpm[] = {
+"4 1 5 1",
+" 	c None",
+"!	c #b987b1",
+"#	c #fbeaf8",
+"$	c #efcbe8",
+"%	c #dbb0d3",
+"!#$%"};

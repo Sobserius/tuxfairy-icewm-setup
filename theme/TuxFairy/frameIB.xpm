@@ -1,0 +1,12 @@
+/* XPM */
+static char * frameIB_xpm[] = {
+"1 4 5 1",
+" 	c None",
+"!	c #dbb0d3",
+"#	c #efcbe8",
+"$	c #fbeaf8",
+"%	c #b987b1",
+"!",
+"#",
+"$",
+"%"};

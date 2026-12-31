@@ -1,0 +1,12 @@
+/* XPM */
+static char * dframeAT_xpm[] = {
+"1 4 5 1",
+" 	c None",
+"!	c #9c3a91",
+"#	c #f9cdf3",
+"$	c #e79adc",
+"%	c #c864b9",
+"!",
+"#",
+"$",
+"%"};

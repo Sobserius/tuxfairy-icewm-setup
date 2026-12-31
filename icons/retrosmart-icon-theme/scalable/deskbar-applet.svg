@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   width="64"
+   height="64"
+   color-interpolation="linearRGB"
+   id="svg2"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="deskbar-applet.svg">
+  <metadata
+     id="metadata65">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs63">
+    <inkscape:perspective
+       id="perspective35"
+       inkscape:persp3d-origin="32 : 21.333333 : 1"
+       inkscape:vp_z="64 : 32 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 32 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <linearGradient
+       id="gradient0-0"
+       gradientUnits="userSpaceOnUse"
+       x1="83.050003"
+       y1="-5.5500002"
+       x2="103.7"
+       y2="26.91">
+      <stop
+         offset="0"
+         stop-color="#faf9d2"
+         id="stop11-0" />
+      <stop
+         offset="1"
+         stop-color="#dddb8f"
+         id="stop13-8" />
+    </linearGradient>
+    <linearGradient
+       id="gradient1-6"
+       gradientUnits="userSpaceOnUse"
+       x1="34.740002"
+       y1="6.0599999"
+       x2="56.810001"
+       y2="23.280001">
+      <stop
+         offset="0"
+         stop-color="#010101"
+         id="stop20" />
+      <stop
+         offset="1"
+         stop-color="#807e5d"
+         id="stop22" />
+    </linearGradient>
+  </defs>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1918"
+     inkscape:window-height="1020"
+     id="namedview61"
+     showgrid="false"
+     inkscape:zoom="11.0625"
+     inkscape:cx="11.887006"
+     inkscape:cy="53.694915"
+     inkscape:window-x="2"
+     inkscape:window-y="30"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <g
+     id="g4">
+    <path
+       style="fill:#000000; fill-opacity:0.3294"
+       d="M52.42 31.27L31 64C48.12 64 62 55.49 62 45C62 39.6 58.32 34.73 52.43 31.27H52.42z            M48 28L51 30L62 16C63.5 14.12 64 12 63 10L48 28z"
+       id="path6" />
+    <path
+       style="fill:#101010"
+       d="M54 6L36 22L49 29L61 14C62.71 11.73 65 8 62 5C59.25 2.25 56 4 54 6z"
+       id="path8" />
+    <linearGradient
+       id="gradient0"
+       gradientUnits="userSpaceOnUse"
+       x1="41.4"
+       y1="19.5"
+       x2="48.47"
+       y2="26.57">
+      <stop
+         offset="0"
+         stop-color="#888888"
+         id="stop11" />
+      <stop
+         offset="0.25"
+         stop-color="#ffffff"
+         id="stop13" />
+      <stop
+         offset="0.75"
+         stop-color="#888888"
+         id="stop15" />
+      <stop
+         offset="1"
+         stop-color="#888888"
+         id="stop17" />
+    </linearGradient>
+    <path
+       style="fill:url(#gradient0)"
+       d="M48 27C50 25 50.75 22 48.75 20C46.75 18 43 18 42 19L37 23L48 27z"
+       id="path19" />
+    <path
+       style="fill:#000000"
+       d="M27 20C12.09 20 0 27.61 0 37V47C0 56.38 12.09 64 27.01 64C41.92 64 54 56.38 54 47V37C54 27.61 41.9 20 27 20H27z"
+       id="path21" />
+    <linearGradient
+       id="gradient1"
+       gradientUnits="userSpaceOnUse"
+       x1="105.74"
+       y1="-37.06"
+       x2="130.73"
+       y2="7.84">
+      <stop
+         offset="0.3484"
+         stop-color="#e7e7e7"
+         id="stop24" />
+      <stop
+         offset="0"
+         stop-color="#fdfdfd"
+         id="stop26" />
+      <stop
+         offset="1"
+         stop-color="#ffffff"
+         id="stop28" />
+    </linearGradient>
+    <path
+       style="fill:url(#gradient1)"
+       d="M27 22C13.19 22 2 28.71 2 37C2 45.28 13.19 52 27.01 52C40.81 52 52 45.28 52.01 37C52 28.71 40.8 22 27 22H27z            M27 26C38.59 26 48 30.92 48.01 37C48 43.07 38.6 48 27.01 48C15.4 48 6 43.07 6 37C6 30.92 15.39 26 27 26H27z"
+       id="path30" />
+    <radialGradient
+       id="gradient2"
+       gradientUnits="userSpaceOnUse"
+       cx="0"
+       cy="0"
+       r="64"
+       gradientTransform="matrix(0.3125,0,0,0.125,26,40)">
+      <stop
+         offset="0"
+         stop-color="#ceceff"
+         id="stop33" />
+      <stop
+         offset="1"
+         stop-color="#9898ff"
+         id="stop35" />
+    </radialGradient>
+    <path
+       style="fill:url(#gradient2)"
+       d="M27 46C36.04 46 43.59 43 45.52 39C43.59 34.99 36.04 32 27 32C17.96 32 10.39 34.99 8.48 39C10.39 43 17.95 46 27 46H27z"
+       id="path37" />
+    <path
+       style="fill:none; stroke:#666698; stroke-width:2"
+       d="M9.11 39.87C12.21 36.9 19.54 34.62 27 34.62C34.45 34.62 41.66 36.78 44.77 39.75"
+       id="path39" />
+    <linearGradient
+       id="gradient3"
+       gradientUnits="userSpaceOnUse"
+       x1="-10.5"
+       y1="-64"
+       x2="64"
+       y2="-64">
+      <stop
+         offset="0"
+         stop-color="#6464ba"
+         id="stop42" />
+      <stop
+         offset="1"
+         stop-color="#c7c7e0"
+         id="stop44" />
+    </linearGradient>
+    <path
+       style="fill:url(#gradient3)"
+       d="M27 28C16.5 28 8 32.02 8 37C8 37.68 8.17 38.35 8.48 39C10.39 34.99 17.95 32 27 32C36.04 32 43.6 34.99 45.53 39C45.83 38.35 46 37.68 46 37C46 32.02 37.49 28 27 28H27z"
+       id="path46" />
+    <path
+       style="fill:#ffffff"
+       d="M17 36C20 37 24 33 21 32C18 31 14 35 17 36z            M38.12 38.25C36.25 40.37 33.62 41.37 28.87 41.94C28.87 41.94 33.37 42.5 35.87 41.62C39.05 40.51 38.12 38.25 38.12 38.25z"
+       id="path48" />
+    <path
+       style="fill:none; stroke:#787878; stroke-width:3; stroke-linecap:round"
+       d="M48.12 16L57.5 7"
+       id="path50" />
+    <linearGradient
+       id="gradient4"
+       gradientUnits="userSpaceOnUse"
+       x1="4"
+       y1="-64"
+       x2="52"
+       y2="-64">
+      <stop
+         offset="0"
+         stop-color="#d1d1ea"
+         id="stop53" />
+      <stop
+         offset="0.5909"
+         stop-color="#4c4c76"
+         id="stop55" />
+      <stop
+         offset="1"
+         stop-color="#75759b"
+         id="stop57" />
+    </linearGradient>
+    <path
+       style="fill:url(#gradient4)"
+       d="M27 52C13.19 52 2 45.48 2 37.45V46.54C2 55.08 13.19 62 27 62C40.82 62 52 55.08 52 46.54V37.45C52 45.48 40.8 52 27 52H27z"
+       id="path59" />
+  </g>
+  <g
+     style="color-interpolation:linearRGB"
+     id="g6739"
+     transform="matrix(0.67465699,0,0,0.67465699,13.881565,0.52472657)">
+    <path
+       style="fill:none;stroke:#000000;stroke-width:6.57961464;stroke-opacity:1"
+       d="M 37.683303,8.5822866 22.94636,15.889359 31.709935,35.044929 22.823562,52.670318 44.941257,38.031613 33.240117,17.394981 37.683303,8.5822866 Z"
+       id="path26"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:#ffcc00;fill-opacity:1;stroke:none"
+       d="M 37.683303,8.5822866 22.94636,15.889359 31.709935,35.044929 22.823562,52.670318 44.941257,38.031613 33.240117,17.394981 37.683303,8.5822866 Z"
+       id="path28"
+       inkscape:connector-curvature="0" />
+  </g>
+</svg>

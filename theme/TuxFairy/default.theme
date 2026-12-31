@@ -1,0 +1,175 @@
+# TuxFairy - a glossy pink IceWM theme made to match tuxfairy.png
+# Based on the layout of SilverXP by Alexander Portnoy, recoloured and redrawn.
+
+ThemeAuthor="TuxFairy"
+ThemeDescription="Glossy pink fairy-Tux theme with glossy glass titlebars and a sparkly Start button"
+
+Look=metal
+
+Gradients="menubg.xpm menusel.xpm switchbg.xpm taskbarbg.xpm dialogbg.xpm taskbuttonbg.xpm taskbuttonactive.xpm taskbuttonminimized.xpm buttonA.xpm buttonI.xpm toolbuttonbg.xpm workspacebuttonbg.xpm workspacebuttonactive.xpm"
+
+# Rollover buttons (O images)
+RolloverButtonsSupported=1
+
+TaskBarClockLeds=0
+TrayDrawBevel=0
+
+# Titlebar
+TitleBarCentered=0
+TitleBarJoinLeft=0
+TitleBarJoinRight=0
+TitleBarJustify=0
+TitleBarHorzOffset=0
+TitleBarVertOffset=0
+TitleBarHeight=26
+ShowMenuButtonIcon=1
+
+# Borders
+BorderSizeX=4
+BorderSizeY=4
+DlgBorderSizeX=4
+DlgBorderSizeY=4
+CornerSizeX=30
+CornerSizeY=30
+
+# Scrollbars
+ScrollBarX=16
+ScrollBarY=16
+
+# Icons
+MenuIconSize=16
+SmallIconSize=16
+LargeIconSize=32
+HugeIconSize=48
+IconPath="/usr/local/share/icons:/usr/local/share/pixmaps:/usr/share/icons:/usr/share/pixmaps"
+IconThemes="retrosmart-icon-theme"
+
+# Quick switch
+QuickSwitchHorzMargin=3
+QuickSwitchVertMargin=3
+QuickSwitchIconMargin=4
+QuickSwitchIconBorder=2
+QuickSwitchSeparatorSize=6
+
+# Titlebar buttons: system menu on the left, minimize/maximize/close on the right
+TitleButtonsLeft="s"
+TitleButtonsRight="xmi"
+TitleButtonsSupported="xmis"
+
+# Fonts
+TitleFontNameXft="DejaVu Sans:size=10:bold"
+MenuFontNameXft="DejaVu Sans:size=10"
+StatusFontNameXft="DejaVu Sans:size=10"
+QuickSwitchFontNameXft="DejaVu Sans:size=10"
+NormalButtonFontNameXft="DejaVu Sans:size=9"
+ActiveButtonFontNameXft="DejaVu Sans:size=9:bold"
+ToolButtonFontNameXft="DejaVu Sans:size=9"
+NormalWorkspaceFontNameXft="DejaVu Sans:size=9"
+ActiveWorkspaceFontNameXft="DejaVu Sans:size=9:bold"
+NormalTaskBarFontNameXft="DejaVu Sans:size=10"
+ActiveTaskBarFontNameXft="DejaVu Sans:size=10:bold"
+MinimizedWindowFontNameXft="DejaVu Sans:size=10"
+ListBoxFontNameXft="DejaVu Sans:size=10"
+ToolTipFontNameXft="DejaVu Sans:size=9"
+ClockFontNameXft="DejaVu Sans:size=10:bold"
+ApmFontNameXft="DejaVu Sans:size=10"
+InputFontNameXft="DejaVu Sans Mono:size=11"
+LabelFontNameXft="DejaVu Sans:size=10"
+
+# Colours
+ColorDialog="rgb:f9/e9/f5"
+ColorNormalBorder="rgb:b9/87/b1"
+ColorActiveBorder="rgb:9c/3a/91"
+
+ColorNormalButton="rgb:f3/d3/ee"
+ColorNormalButtonText="rgb:3d/18/38"
+ColorActiveButton="rgb:e9/a3/de"
+ColorActiveButtonText="rgb:3d/18/38"
+ColorNormalTitleButton="rgb:f0/c4/e9"
+ColorNormalTitleButtonText="rgb:4a/1d/44"
+ColorToolButton=""
+ColorToolButtonText=""
+ColorNormalWorkspaceButton=""
+ColorNormalWorkspaceButtonText="rgb:4a/1d/44"
+ColorActiveWorkspaceButton=""
+ColorActiveWorkspaceButtonText="rgb:ff/ff/ff"
+
+ColorNormalTitleBar="rgb:e9/b8/e0"
+ColorNormalTitleBarText="rgb:6b/2a/62"
+ColorNormalTitleBarShadow="rgb:fd/f2/fb"
+ColorActiveTitleBar="rgb:e5/7f/d5"
+ColorActiveTitleBarText="rgb:ff/ff/ff"
+ColorActiveTitleBarShadow="rgb:7c/2b/72"
+
+ColorNormalMinimizedWindow="rgb:f9/e9/f5"
+ColorNormalMinimizedWindowText="rgb:3d/18/38"
+ColorActiveMinimizedWindow="rgb:f9/e9/f5"
+ColorActiveMinimizedWindowText="rgb:3d/18/38"
+
+ColorNormalMenu="rgb:ff/f9/fe"
+ColorNormalMenuItemText="rgb:3d/18/38"
+ColorActiveMenuItem="rgb:ec/96/e0"
+ColorActiveMenuItemText="rgb:3d/18/38"
+ColorDisabledMenuItemText="rgb:a9/8a/a3"
+ColorDisabledMenuItemShadow=""
+
+ColorMoveSizeStatus="rgb:f9/e9/f5"
+ColorMoveSizeStatusText="rgb:3d/18/38"
+ColorQuickSwitch="rgb:f9/e9/f5"
+ColorQuickSwitchText="rgb:3d/18/38"
+ColorQuickSwitchActive="rgb:e5/8a/d8"
+
+ColorDefaultTaskBar="rgb:f0/b3/e6"
+ColorNormalTaskBarApp="rgb:f7/d9/f2"
+ColorNormalTaskBarAppText="rgb:4a/1d/44"
+ColorActiveTaskBarApp="rgb:c2/46/b1"
+ColorActiveTaskBarAppText="rgb:ff/ff/ff"
+ColorMinimizedTaskBarApp="rgb:f0/dc/ec"
+ColorMinimizedTaskBarAppText="rgb:5a/35/54"
+ColorInvisibleTaskBarApp="rgb:c9/a3/c2"
+ColorInvisibleTaskBarAppText="rgb:4a/1d/44"
+
+ColorScrollBar="rgb:f9/e9/f5"
+ColorScrollBarSlider="rgb:ee/c4/e8"
+ColorScrollBarButton="rgb:e8/a6/de"
+ColorScrollBarArrow="rgb:f5/d3/ef"
+ColorScrollBarButtonArrow="rgb:6b/2a/62"
+ColorScrollBarInactiveArrow="rgb:b5/8f/ae"
+
+ColorListBox="rgb:ff/fa/ff"
+ColorListBoxText="rgb:3d/18/38"
+ColorListBoxSelection="rgb:ec/96/e0"
+ColorListBoxSelectionText="rgb:3d/18/38"
+
+ColorToolTip="rgb:ff/f8/d6"
+ColorToolTipText="rgb:4a/1d/44"
+
+ColorLabel="rgb:f9/e9/f5"
+ColorLabelText="rgb:3d/18/38"
+ColorInput="rgb:ff/ff/ff"
+ColorInputText="rgb:3d/18/38"
+ColorInputSelection="rgb:f3/b3/ea"
+ColorInputSelectionText="rgb:3d/18/38"
+
+ColorClock=""
+ColorClockText="rgb:4a/1d/44"
+ColorApm=""
+ColorApmText="rgb:4a/1d/44"
+
+ColorCPUStatusUser="rgb:e5/5b/b0"
+ColorCPUStatusSystem="rgb:b0/3a/a0"
+ColorCPUStatusInterrupts="rgb:ff/d8/4a"
+ColorCPUStatusIoWait="rgb:8e/6f/d0"
+ColorCPUStatusSoftIrq="rgb:ff/9a/d5"
+ColorCPUStatusNice="rgb:6f/d0/e0"
+ColorCPUStatusIdle=""
+
+ColorNetSend="rgb:ff/d8/4a"
+ColorNetReceive="rgb:e5/5b/b0"
+ColorNetIdle=""
+
+# Desktop background (used by icewmbg)
+DesktopBackgroundImage="/home/sob/Pictures/tuxfairy.png"
+DesktopBackgroundScaled=1
+DesktopBackgroundCenter=0
+DesktopBackgroundColor="rgb:d8/70/c7"

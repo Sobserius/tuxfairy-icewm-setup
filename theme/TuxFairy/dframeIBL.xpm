@@ -1,0 +1,11 @@
+/* XPM */
+static char * dframeIBL_xpm[] = {
+"4 4 4 1",
+" 	c None",
+"!	c #b987b1",
+"#	c #fbeaf8",
+"$	c #efcbe8",
+"!#$!",
+"!#$$",
+"!###",
+"!!!!"};
